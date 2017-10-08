@@ -1,5 +1,5 @@
 \<?xml version="1.0" encoding="windows-1251"?>
-\<WelcomingMessage>
+\<News>
 \<Hidden>0\</Hidden>
 \<NewsCode>NEW1\<\NewsCode>
 \<ru>
@@ -16,4 +16,4 @@
 Welcome again! The dev is probably lounging right now but wouldn't mind playing Dirt 4 if you invite him :)
 \</eng-body>
 \</eng>
-\</WelcomingMessage>
+\</News>
