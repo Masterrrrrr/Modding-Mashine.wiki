@@ -5,3 +5,7 @@ THIS WIKI IS USED BY
 _a programm for modding multiplayer games for all users simultaneously._
 
 There are probably nothing interesting.
+
+***
+Author
+[STEAM](http://steamcommunity.com/id/newcustomname/)
