@@ -1,7 +1,7 @@
 THIS WIKI IS USED BY
 
-# MODDING MASHINE
+## MODDING MASHINE
 
-- a programm for modding multiplayer games for all users simultaneously.
+_a programm for modding multiplayer games for all users simultaneously._
 
 There are probably nothing interesting.
