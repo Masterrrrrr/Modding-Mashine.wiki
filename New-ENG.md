@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="windows-1251"?> <html><head> <title> First news title / 1</title> </head> <body><img src="https://www.slurp-ramen.com/wp-content/uploads/2017/06/hello-768x337.png" alt="Image"> <br> Hello! There will be news and interesting messages. </body> </html>
