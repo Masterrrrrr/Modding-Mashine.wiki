@@ -1,1 +1,1 @@
-<?xml version="1.0" encoding="windows-1251"?><html><head> <title> Заголовок первой новости / 1</title> </head> <body><img src="https://www.slurp-ramen.com/wp-content/uploads/2017/06/hello-768x337.png" alt="Тут картинка"> <br> Добро пожаловать! Тут будут разные новости и интересные сообщения </body> </html>
+<html><head> <title> Заголовок первой новости / 1</title> </head> <body><img src="https://www.slurp-ramen.com/wp-content/uploads/2017/06/hello-768x337.png" alt="Тут картинка"> <br> Добро пожаловать! Тут будут разные новости и интересные сообщения </body> </html>
